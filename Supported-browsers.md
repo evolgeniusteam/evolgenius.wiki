@@ -1,5 +1,4 @@
-#summary supported browsers
-
+# Supported browsers
 
 Browser	| Version | Operating systems | Download link
 --------|---------|-------------------|--------------
@@ -8,7 +7,6 @@ Firefox|>= 3|All|http://www.mozilla.org/en-US/firefox/
 Opera|>= 10|All|http://www.opera.com/
 Safari|>= 5|Mac **|http://www.apple.com/safari/
 
+\* Google Chrome / Chromium is strongly recommended !!
 
-* Google Chrome / Chromium is strongly recommended !!
-
-** not tested on PC
+\** not tested on PC
