@@ -6,11 +6,11 @@ Let's use the same tree again:
 
 First of all add a dataset named "branch colors" to change the colors of the branches by clicking the "branch colors" icon on the "Annotation upload" tab:
  
-> ## lines start with # are annotations; you can put an annotation line
+> # lines start with # are annotations; you can put an annotation line
 
-> ## anywhere in this dataset, provided that the # is the first character
+> # anywhere in this dataset, provided that the # is the first character
 
-> ##   of the line
+> #   of the line
 
 > ## let the dataset begin: all fields of a line are seperated by 'tab'
 
