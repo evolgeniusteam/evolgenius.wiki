@@ -64,15 +64,15 @@ The following are more examples:
                         </tr>
                         <tr> 
                             <td> 
-##color strips   
- !defaultstrokewidth	2   
- !defaultstrokecolor	gold   
- !type	rect,circle,star,triangle   
- !showlegends	1   
- A	red,green,blue:red   
- B	purple,darkred,lightgreen   
- C	lightblue   
- D	darkgreen,grey,pink   
+##color strips<br/>
+ !defaultstrokewidth	2   <br/>
+ !defaultstrokecolor	gold   <br/>
+ !type	rect,circle,star,triangle   <br/>
+ !showlegends	1   <br/>
+ A	red,green,blue:red   <br/>
+ B	purple,darkred,lightgreen   <br/>
+ C	lightblue   <br/>
+ D	darkgreen,grey,pink   <br/>
  
                             </td> 
                             <td>
