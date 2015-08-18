@@ -23,4 +23,79 @@ In EvolView, the colour attribute of an object can be written as :
 
 When the stroke_color is omitted, no stroke will be drawn.
 
+### default stroke width
+By default, a stroke width of '1' (one pixel) will be used; this can be changed by using a modifier:
 
+> !defaultStrokeWidth    stroke_width_value
+
+Note this value will be applied to all shapes.
+
+### default stroke color
+A default colour can also be specified by the following modifier:
+
+> !defaultStrokeColor   valid_stroke_color
+
+and it will be applied to shapes without user-supplied stroke colours.
+
+
+### more examples
+The following are more examples:
+
+<table border="1">
+                    <tbody>
+                        <tr>
+                            <th>Dataset</th> 
+                            <th>Plot</th> 
+                        </tr>
+                        <tr>
+                            <td>
+ ##color strips
+ !defaultstrokewidth	2
+ !type	rect,circle,star,triangle
+ !showlegends	1
+ A	red,green,blue:red
+ B	purple,darkred,lightgreen
+ C	lightblue
+ D	darkgreen,grey,pink 
+                            </td> 
+                            <td>
+                                <img src="https://lh4.googleusercontent.com/-qtqj7Hu0Hvg/U0zzmFxoosI/AAAAAAAAAR8/059IuaMIbg8/w533-h195-no/EvolView___my_projects_and_trees.png"> 
+                            </td> 
+                        </tr>
+                        <tr> 
+                            <td> 
+##color strips
+ !defaultstrokewidth	2
+ !defaultstrokecolor	gold
+ !type	rect,circle,star,triangle
+ !showlegends	1
+ A	red,green,blue:red
+ B	purple,darkred,lightgreen
+ C	lightblue
+ D	darkgreen,grey,pink
+
+                            </td> 
+                            <td>
+                                <img src="https://lh6.googleusercontent.com/-88kDoZGmmwA/U0z0hQBAO6I/AAAAAAAAASc/IHU7sjgF1Lg/w540-h178-no/EvolView___my_projects_and_trees.png">
+                            </td> 
+                        </tr>
+                        <tr>
+                            <td>
+## a bar plot 
+ !groups	group 1,group 2,group 3
+ !colors	#028482,#7ABA7A:red,#B76EB8
+ !align
+ !itemHeightPCT	60
+ A	8,13,5
+ B	10,20,7
+ C	8,9,7
+ D	20,5,20                                
+                            </td> 
+                            <td>
+                                <img src="https://lh5.googleusercontent.com/-Q0UYVsgcex8/U0z1kp_nAjI/AAAAAAAAATE/GgTB00GDHL4/w405-h199-no/EvolView___my_projects_and_trees.png">
+                            </td> 
+                        </tr> 
+                    </tbody>
+                </table>
+
+Have fun!!
