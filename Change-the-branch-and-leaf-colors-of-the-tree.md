@@ -1,18 +1,28 @@
 in the following we'll add several datasets to change the appearances of the tree.
 
 Let's use the same tree again:
+
 `(chicken,((mouse,rat),(chimp,human)));`
 
 First of all add a dataset named "branch colors" to change the colors of the branches by clicking the "branch colors" icon on the "Annotation upload" tab:
  
-` ## lines start with # are annotations; you can put an annotation line`
- `##   anywhere in this dataset, provided that the # is the first character`
- `##   of the line`
- `## let the dataset begin: all fields of a line are seperated by 'tab'`
- `## first all, color all branches with 'grey'`
- `human,chicken	grey	ad`
- `## and then highlight the branches connecting human and chimp`
- `human,chimp	red	ad`
+`
+## lines start with # are annotations; you can put an annotation line
+
+## anywhere in this dataset, provided that the # is the first character
+
+##   of the line
+
+## let the dataset begin: all fields of a line are seperated by 'tab'
+
+## first all, color all branches with 'grey'
+
+human,chicken	grey	ad
+
+## and then highlight the branches connecting human and chimp
+
+human,chimp	red	ad
+`
  
 
 before applying the dataset	
