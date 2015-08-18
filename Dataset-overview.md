@@ -37,3 +37,27 @@ Here are a list of KA-pairs common to all datasets; dataset-specific KA-pairs wi
 
 <table class="wikitable"><tbody><tr><td style="border: 1px solid #ccc; padding: 5px;"> <strong>Key</strong> (case insensitive) </td><td style="border: 1px solid #ccc; padding: 5px;"> <strong>Value</strong> </td><td style="border: 1px solid #ccc; padding: 5px;"> <strong>Description</strong> </td></tr> <tr><td style="border: 1px solid #ccc; padding: 5px;"> <tt>!</tt>Groups or <tt>!</tt>LegendText </td><td style="border: 1px solid #ccc; padding: 5px;">comma separated text</td><td style="border: 1px solid #ccc; padding: 5px;"> Legend texts; for example 'group_a,group_b,group_c'</td></tr> <tr><td style="border: 1px solid #ccc; padding: 5px;"> <tt>!</tt>LegendStyle or <tt>!</tt>Style  </td><td style="border: 1px solid #ccc; padding: 5px;"> rect or circle or star </td><td style="border: 1px solid #ccc; padding: 5px;"> shapes to be plotted before the legend texts; default = rect </td></tr> <tr><td style="border: 1px solid #ccc; padding: 5px;"> <tt>!</tt>LegendColors or <tt>!</tt>Colors </td><td style="border: 1px solid #ccc; padding: 5px;">comma separated color codes or names</td><td style="border: 1px solid #ccc; padding: 5px;"> colors to be applied to the shapes specified by LegendStyle; for example 'red,green,yellow' ; note the number of colors should match the number of legend fields</td></tr> <tr><td style="border: 1px solid #ccc; padding: 5px;"> <tt>!</tt>Title or <tt>!</tt>Legend </td><td style="border: 1px solid #ccc; padding: 5px;"> text </td><td style="border: 1px solid #ccc; padding: 5px;"> title of the legend; default = name of the dataset </td></tr> <tr><td style="border: 1px solid #ccc; padding: 5px;"> <tt>!</tt>ShowLegends </td><td style="border: 1px solid #ccc; padding: 5px;"> 0 or 1 </td><td style="border: 1px solid #ccc; padding: 5px;"> 0 : hide legends; 1 : show legends </td></tr> <tr><td style="border: 1px solid #ccc; padding: 5px;"> <tt>!</tt>opacity </td><td style="border: 1px solid #ccc; padding: 5px;"> float number between 0 to 1 </td><td style="border: 1px solid #ccc; padding: 5px;"> opacity of the dataset </td></tr> <tr><td style="border: 1px solid #ccc; padding: 5px;"> <tt>!</tt>PlotWidth  </td><td style="border: 1px solid #ccc; padding: 5px;"> integer &gt; 0 </td><td style="border: 1px solid #ccc; padding: 5px;"> pixel width of the dataset on canvas </td></tr> </tbody></table>
 
+_**please always use TAB to separate the modifiers and their values!!**_
+
+### Data
+Data are usually tab-delimited three-column texts, with the third column optional.
+
+### first column: the location
+
+the first column dictates where the data to be plotted. It usually contains the name of a leaf node, or two leaf names separated by a ','.
+
+one single leaf name dictates that the data will be plotted on / next to / under the leaf or the branch connecting directly to the leaf node
+
+two leaf names, on the hand, dictates that the data will be displayed on the branch representing the last common ancestor of the two leaf nodes
+For example:
+
+> chicken
+> mouse,human
+
+### second column: data to be displayed
+
+### third column: optional commands to change the default behavior of the input
+
+in this case, an 'ad' dictates that the branches of not only the common ancestor of human and mouse, but also all descendents (ad) the common ancestor will be colored in red.
+
+_**please always use TAB to separate the columns.**_
