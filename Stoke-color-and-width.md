@@ -8,3 +8,12 @@ One potential use of stroke colour is to make hollowed shapes like the following
 The tree:
 > (A:0.1,B:0.2,(C:0.3,D:0.4)100:0.5)90:0.43;
 
+> \##color strips
+> !defaultstrokewidth	1
+> !type	rect,star,triangle,rect
+> !showlegends	0
+>  A	white:grey,white:blue
+>  B	white:red
+>  C	white:grey
+>  D	white:red
+
