@@ -61,3 +61,16 @@ For example:
 in this case, an 'ad' dictates that the branches of not only the common ancestor of human and mouse, but also all descendents (ad) the common ancestor will be colored in red.
 
 _**please always use TAB to separate the columns.**_
+
+### So far the following datasets are supported
+1. Pie charts
+1. Bars
+1. Branch color
+1. Leaf color
+1. Leaf background color
+1. Color strip and color shapes
+1. Protein domains
+1. Leaf label decorations
+1. Group labels
+1. Dot Plots
+1. Heatmap
