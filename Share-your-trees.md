@@ -50,11 +50,13 @@ So far three Sharing Modes are supported:
 * if you delete a shared tree and dataset, they will no longer be available to others
 * others can view and interact with the tree
 * any changes made by others will NOT be saved
+
 ### Collaborate (risky)
 * all your changes to the trees and datasets will be updated to the shared trees
 * if you delete a shared tree and dataset, they will no longer be available to others
 * others can view, interact with and edit the tree
 * any changes made by others will be saved
+
 ### Publish
 * share a copy of your trees and datasets
 * you will not be able to change / delete the trees and datasets after publishing
