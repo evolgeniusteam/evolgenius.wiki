@@ -167,7 +167,7 @@ Here are some examples:
  C	8,9,7<br/>
  D	20,5,20<br/>
   </td> <td> 
-                        <img rc="https://lh3.googleusercontent.com/-1ErKQPGOaAA/UacSs_2b8jI/AAAAAAAAAIw/D7t63lPO6rQ/w251-h147-no/ev.barcharts.008.png"> </td> </tr> <tr> <td>  
+                        <img src="https://lh3.googleusercontent.com/-1ErKQPGOaAA/UacSs_2b8jI/AAAAAAAAAIw/D7t63lPO6rQ/w251-h147-no/ev.barcharts.008.png"> </td> </tr> <tr> <td>  
  !groups	group 1,group 2,group 3<br/>
  !colors	#028482,#7ABA7A,#B76EB8<br/>
  ## -- bar height increases / decreases with increasing / decreasing vertical scale --<br/>
