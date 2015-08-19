@@ -1,5 +1,7 @@
 The "app" page consists mainly six components:
 
+![](https://img.skitch.com/20120508-ee8d914sgumwa354p1n1irctg4.png)
+
 1. A header bar. Several widgets are included, including:    
 A "account setting" button; for registered users only    
 A "Logout" button.    
