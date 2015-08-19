@@ -227,7 +227,7 @@ The 'value' of the 'key' _**!showdataValue**_ can be any combination of the foll
 More examples using the same tree above:
 
 <table border="1"> 
-                    <tbody><tr> <th>Dataset</th> <th>Plot</th> </tr> <tr> <td> <blockquote> 
+                    <tbody><tr> <th>Dataset</th> <th>Plot</th> </tr> <tr> <td>  
 !groups	group 1,group 2,group 3
  !colors	#028482,#7ABA7A,#B76EB8
  !title	Example of barplots 4
@@ -241,8 +241,8 @@ More examples using the same tree above:
  B	10,20,7
  C	8,9,7
  D	20,5,20
-  </blockquote></td> <td> 
-                        <img src="https://lh6.googleusercontent.com/-w_L-89qu89M/VDLtrlgClNI/AAAAAAAAAXs/2ITFC79Mxhs/w359-h175-no/EvolView__project_-_Documentation__tree_-_for_bars.png"></td></tr> <tr> <td colspan="2"> <b> ###  text align == end in circular mode ### </b> </td> </tr> <tr> <td> <blockquote> 
+  </td> <td> 
+                        <img src="https://lh6.googleusercontent.com/-w_L-89qu89M/VDLtrlgClNI/AAAAAAAAAXs/2ITFC79Mxhs/w359-h175-no/EvolView__project_-_Documentation__tree_-_for_bars.png"></td></tr> <tr> <td colspan="2"> <b> ###  text align == end in circular mode ### </b> </td> </tr> <tr> <td>  
 !groups	group 1,group 2,group 3
  !colors	#028482,#7ABA7A,#B76EB8
  !title	Example of barplots 4
@@ -256,8 +256,8 @@ More examples using the same tree above:
  B	10,20,7
  C	8,9,7
  D	20,5,20
-  </blockquote></td> <td> 
-                        <img src="https://lh3.googleusercontent.com/-h5eFtH3ezNU/VDL2ZTVYUDI/AAAAAAAAAZs/1rqw2TIvGlQ/w546-h429-no/EvolView__project_-_Documentation__tree_-_for_bars.png"></td></tr> <tr> <td colspan="2"> <b> ###  text align == start in circular mode ### </b> </td> </tr> <tr> <td> <blockquote> 
+  </td> <td> 
+                        <img src="https://lh3.googleusercontent.com/-h5eFtH3ezNU/VDL2ZTVYUDI/AAAAAAAAAZs/1rqw2TIvGlQ/w546-h429-no/EvolView__project_-_Documentation__tree_-_for_bars.png"></td></tr> <tr> <td colspan="2"> <b> ###  text align == start in circular mode ### </b> </td> </tr> <tr> <td>  
 !groups	group 1,group 2,group 3
  !colors	#028482,#7ABA7A,#B76EB8
  !title	Example of barplots 4
@@ -271,8 +271,7 @@ More examples using the same tree above:
  B	10,20,7
  C	8,9,7
  D	20,5,20
-  </blockquote></td> <td> 
+  </td> <td> 
                         <img src="https://lh5.googleusercontent.com/-eJj7i2tmmHk/VDL2vpSR0_I/AAAAAAAAAZ0/0KHtCgp_shg/w542-h429-no/EvolView__project_-_Documentation__tree_-_for_bars.png"></td></tr> 
                     </tbody>
                 </table>
-
