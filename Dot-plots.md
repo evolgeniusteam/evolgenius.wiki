@@ -87,7 +87,7 @@ _**notes on preparing your datasets!!**_
 
 User can choose different stroke colors for different columns using the modifier !colors; for example, by simply changing the value of !colors to :
 
-> #028482:blue,#7ABA7A:gold,#B76EB8:darkgrey
+> \#028482:blue,#7ABA7A:gold,#B76EB8:darkgrey
 
 we can have a dot plot like the following:
 
