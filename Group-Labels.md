@@ -128,7 +128,8 @@ chicken	  text=cute by itself <br/>
  chicken	  text=cute by itself<br/>
  mouse,rat	text=rodent<br/>
  chimp,human	text=mammal<br/>
-                     </td><td> <img src="https://lh3.googleusercontent.com/-2AJe6zw4OWE/VI6kgCD6NNI/AAAAAAAAAdU/d9BHv_PqfZY/w315-h332-no/EvolView__project_-_Admin__tree_-_group_label.png"> </td></tr> <tr> <td colspan="2"> <b> ### use linewidth and linestyle to change the looks of group lines   #### </b> </td> </tr> <tr><td>  !GroupLabel	linewidth=10,linestyle=dashed,color=red,fontcolor=black<br/>
+                     </td><td> <img src="https://lh3.googleusercontent.com/-2AJe6zw4OWE/VI6kgCD6NNI/AAAAAAAAAdU/d9BHv_PqfZY/w315-h332-no/EvolView__project_-_Admin__tree_-_group_label.png"> </td></tr> <tr> <td colspan="2"> <b> ### use linewidth and linestyle to change the looks of group lines   #### </b> </td> </tr> <tr><td>
+!GroupLabel	linewidth=10,linestyle=dashed,<br/>color=red,fontcolor=black<br/>
  chicken	  text=cute by itself<br/>
  mouse,rat	text=rodent<br/>
  chimp,human	text=mammal<br/>
