@@ -85,6 +85,7 @@ Here are some examples:
  C	lightblue<br/>
  D	darkgreen,grey,pink<br/>
                          </td> <td>
+<img src="https://lh6.googleusercontent.com/-193Ote_J2m0/UahZNaAA4JI/AAAAAAAAAM8/f4P31Hbl6R8/w326-h163-no/Screen+Shot+2013-05-31+at+9.54.08+AM.png">
                         </td> </tr> <tr> <td>!itemHeightPCT</td> <td>  
  ##color strips<br/>
  !type	strip,check,rect,star,circle<br/>
@@ -95,8 +96,7 @@ Here are some examples:
  B	purple,darkred,lightgreen<br/>
  C	lightblue<br/>
  D	darkgreen,grey,pink<br/>
-  </td> <td>
-                        <img src="https://lh6.googleusercontent.com/-193Ote_J2m0/UahZNaAA4JI/AAAAAAAAAM8/f4P31Hbl6R8/w326-h163-no/Screen+Shot+2013-05-31+at+9.54.08+AM.png"></td> </tr> <tr> <td>!stripHeightPCT</td> <td>  
+  </td> <td><img src="https://lh3.googleusercontent.com/-TH1EUbKvovw/UahZOCklmAI/AAAAAAAAANM/feXpVs85dbA/w326-h164-no/Screen+Shot+2013-05-31+at+9.56.33+AM.png"></td> </tr> <tr> <td>!stripHeightPCT</td> <td>  
  ##color strips<br/>
  !type	strip,check,rect,star,circle<br/>
  ## -- by default, strip will always take 100% available height; make it 80 in this example --<br/>
@@ -123,4 +123,3 @@ Here are some examples:
                         </tr>
                     </tbody>
                 </table>
-
