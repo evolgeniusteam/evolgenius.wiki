@@ -226,8 +226,8 @@ The 'value' of the 'key' _**!showdataValue**_ can be any combination of the foll
 
 More examples using the same tree above:
 
-<table border="1" style="font-size:12px;"> 
-                    <tbody><tr> <th>Dataset</th> <th>Plot</th> </tr> <tr> <td>  
+<table border="1"> 
+                    <tbody><tr> <th>Dataset</th> <th>Plot</th> </tr> <tr> <td width="50%">  
 !groups	group 1,group 2,group 3 <br/>
  !colors	#028482,#7ABA7A,#B76EB8<br/>
  !title	Example of barplots 4<br/>
