@@ -141,3 +141,67 @@ Here are examples showing how these attributes work:
                      </td> <td> <img src="https://www.evernote.com/shard/s130/sh/ddd4983c-0d1b-486f-8748-7bd20f0d133c/c4d990bfb9be0c48e7bd992aed86799a/res/1805b277-3d8c-4b85-9680-fb8e1cae0604/skitch.png"> </td> </tr> <tr> <td colspan="2"> <b> roundedcorner=5 </b> </td> </tr> <tr> <td>  !heatmap	margin=2,colwidth=30,roundedcorner=5
                      </td> <td> <img src="https://www.evernote.com/shard/s130/sh/97ba0064-3051-4e19-a904-32725fd7bd2e/bec3e8d6e69041b64177780abe0f08cc/res/9b7e48cb-e0c3-4ccd-9ee8-4e8360d6b812/skitch.png"> </td> </tr> </tbody>
                 </table>
+
+## Show data value
+
+The 'value' of the 'key' `**!showdataValue**` can be any combination of the following, separated by a ",":
+
+<table class="wikitable"><tbody><tr><td style="border: 1px solid #ccc; padding: 5px;">  </td><td style="border: 1px solid #ccc; padding: 5px;"> <strong>alternative value</strong> </td><td style="border: 1px solid #ccc; padding: 5px;"> <strong>description</strong> </td></tr> <tr><td style="border: 1px solid #ccc; padding: 5px;"> show = 1 </td><td style="border: 1px solid #ccc; padding: 5px;"> 0 </td><td style="border: 1px solid #ccc; padding: 5px;"> show or hide data values; optional; the data values will be shown if omitted </td></tr> <tr><td style="border: 1px solid #ccc; padding: 5px;"> fontsize=12 </td><td style="border: 1px solid #ccc; padding: 5px;"> any integer </td><td style="border: 1px solid #ccc; padding: 5px;"> set font size; optional; default = 10 </td></tr> <tr><td style="border: 1px solid #ccc; padding: 5px;"> fontcolor=red </td><td style="border: 1px solid #ccc; padding: 5px;"> any value color name </td><td style="border: 1px solid #ccc; padding: 5px;"> set text color; optional; default = 'black' or 'white' depending on the background color </td></tr> <tr><td style="border: 1px solid #ccc; padding: 5px;"> fontitalic=1 </td><td style="border: 1px solid #ccc; padding: 5px;"> 0 </td><td style="border: 1px solid #ccc; padding: 5px;"> set font italic; optional; default = 0 </td></tr> </tbody>
+                </table>
+
+_**NOTE**: when 'fontcolor' is omitted, a 'black' or 'white' color will be chosen automatically depending the background color of each value in order to increase readability._
+
+## Color gradient
+
+Creating color gradient is very easy in EvolView by using the !colorgradient or !colorspectrum modifier. Here are a few examples:
+
+<table border="1"> <tbody><tr><th>Dataset</th><th>Plot</th></tr> <tr> <td>  
+#heatmap <br/>
+ !title	Example of heatmap<br/>
+ !showLegends	1<br/>
+ #!defaultStrokeColor	gold<br/>
+ #!defaultStrokeWidth	2<br/>
+ !colorgradient	green, yellow,red<br/>
+ !colorgradientMarkLabel	0,5,10,15,20,25<br/>
+ # -- heatmap column labels --<br/>
+ !showHeatMapColumnLabel	1<br/>
+ !heatmapColumnLabels	e1,e2,e3,control<br/>
+ # -- heatmap --<br/>
+ !heatmap	margin=2,colwidth=30,roundedcorner=2<br/>
+ # -- show data value <br/>
+ !showdataValue	show=1,fontsize=12,fontitalic=0,textalign=start<br/>
+ A	0,3,5,6<br/>
+ B	7,9,10,12<br/>
+ C	13,15,16,19<br/>
+ D	20,22,23,25<br/>
+                     </td> <td> <img src="https://www.evernote.com/shard/s130/sh/107661f6-4182-4253-924c-36b6ead56061/50bb914607878de5b496b23a0d33a001/res/9cf50882-be0f-4ad5-831a-6c42462e2df6/skitch.png"> </td> </tr> <tr> <td>  ## -- red to white to blue --<br/>
+ !colorgradient	red,white,blue<br/>
+                     </td> <td> <img src="https://www.evernote.com/shard/s130/sh/44d70834-aeb4-4fb0-86cc-258eb06a6f0a/c9c06609fa5ab4562c3be3bacd8fbd1c/res/5b2444ff-a1c1-4845-a3d6-d4dca88bd0e3/skitch.png"> </td> </tr> <tr> <td>  ## -- grays; only two colors here --<br/>
+ !colorgradient	black,white<br/>
+                     </td> <td> <img src="https://www.evernote.com/shard/s130/sh/92c73c7a-edc6-494d-905d-a0aafe5b6a98/80437e42b6ee42c672162cf7ce281cd6/res/ddfd893f-6b10-4c11-9867-51961ac87e07/skitch.png"> </td> </tr> <tr> <td>  ## -- use five colors this time --<br/>
+ !colorgradient	blue,red,yellow,white,green<br/>
+                     </td> <td> <img src="https://www.evernote.com/shard/s130/sh/f9f5d53f-5624-4886-9975-9db5ec1f0e3e/da3b7385b8910e83a2297004f790e2a2/res/79437190-9b9d-463f-9d50-d9336d878b36/skitch.png"> </td> </tr> </tbody>
+                </table>
+
+## Tick labels of the color gradient of the legend
+
+EvolView calculates automatically where the ticks and tick labels to plot on the color gradient of the legend, based on the min and max of user data. However, the results are not always up to users' standard. Users can use modifier !colorgradientMarkLabel / !colorgradientMarkLabels to customize the tick labels.
+
+The value of the modifier is one or more valid numbers, separated by ','. Here are some examples:
+
+<table border="1"> <tbody><tr><th>Dataset</th><th>Plot</th></tr> <tr> <td colspan="2"> <b> color gradient tick labels are automatically positioned </b> </td> </tr> <tr> <td>  #heatmap<br/>
+ !title	Example of heatmap<br/>
+ !showLegends	1<br/>
+ !colorgradient	blue,red,yellow,white,green<br/>
+ !showHeatMapColumnLabel	1<br/>
+ !heatmapColumnLabels	e1,e2,e3,control<br/>
+ !heatmap	margin=1,colwidth=30,roundedcorner=0<br/>
+ !showdataValue	show=1,fontsize=12,fontitalic=0<br/>
+ A	-1,3,5,6<br/>
+ B	7,9,10,12<br/>
+ C	13,15,16,19<br/>
+ D	20,22,23,25<br/>
+                     </td> <td> <img src="https://www.evernote.com/shard/s130/sh/e10d66b6-1306-49f5-834a-0652bc076384/e2b3583cc1de85dcf6df17749db78343/res/0988b3be-59f5-4b6b-9661-f017dd74cafb/skitch.png"> </td> </tr> <tr> <td colspan="2"> <b> customized tick labels using <tt>!</tt>colorgradientMarkLabel  </b> </td> </tr> <tr> <td>  !colorgradientMarkLabel	0,5,10,15,20,25<br/>
+                     </td> <td> <img src="https://www.evernote.com/shard/s130/sh/4f531802-77bf-46c9-ba88-b7ad22ba4965/271dc8512177a4203d78e20f73019558/res/e35847a1-d5b0-4f81-837e-780b1fca73da/skitch.png"> </td> </tr> </tbody>
+                </table>
+
