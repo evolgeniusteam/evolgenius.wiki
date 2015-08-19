@@ -104,3 +104,123 @@ the tree :
                     <img src="https://lh3.googleusercontent.com/-XcbQV79KtWw/Uab0LHLJCgI/AAAAAAAAAFk/tG07W3EVTOc/w394-h336-no/ev.barcharts.003.png"> </td></tr> 
                     </tbody>
                 </table>
+
+## heights of individual bars
+
+By default, the height of an individual bar is 10 pixel, it can be changed using two modifiers:
+
+* !itemHeightPX
+* !itemHeightPCT
+
+!itemHeightPX specifies the absolute pixel height for individual bars; its value ranges from >0 to 40.    
+Here are some examples:
+
+<table border="1">
+                    <tbody><tr> <th>Dataset</th> <th>Plot</th> </tr> <tr> <td> <blockquote><pre> 
+ !groups	group 1,group 2,group 3 <br/>
+ !colors	#028482,#7ABA7A,#B76EB8<br/>
+ ## -- set height for individual bars --<br/>
+ ## -- default value is 10 --<br/>
+ !itemHeightPX	10<br/>
+ A	8,13,5<br/>
+ B	10,20,7<br/>
+ C	8,9,7<br/>
+ D	20,5,20<br/>
+ </pre> </blockquote></td> <td> 
+                        <img src="https://lh3.googleusercontent.com/-y7rmzaiO4nI/UacOYgftrFI/AAAAAAAAAHI/tOjO8LAYngw/w242-h155-no/ev.barcharts.005.png"> </td> </tr> <tr> <td> <blockquote><pre> 
+ !groups	group 1,group 2,group 3<br/>
+ !colors	#028482,#7ABA7A,#B76EB8<br/>
+ ## -- now we change the height to 20 --<br/>
+ !itemHeightPX	20<br/>
+ A	8,13,5<br/>
+ B	10,20,7<br/>
+ C	8,9,7<br/>
+ D	20,5,20<br/>
+ </pre> </blockquote></td> <td> 
+                        <img src="https://lh3.googleusercontent.com/-RUCmnMRaN6g/UacOYiheQ0I/AAAAAAAAAHE/7QgVnpUNsLA/w239-h150-no/ev.barcharts.006.png"> </td> </tr> <tr> <td> <blockquote><pre> 
+ !groups	group 1,group 2,group 3<br/>
+ !colors	#028482,#7ABA7A,#B76EB8<br/>
+ ## -- if the pixel height is larger than the available space, <br/>
+ ## -- which is 30 pixel in this case, as indicated by the pink box under leaf node 'A' --<br/>
+ ## -- only available space will be taken by the bars (30 pixel) --<br/>
+ !itemHeightPX	35<br/>
+ A	8,13,5<br/>
+ B	10,20,7<br/>
+ C	8,9,7<br/>
+ D	20,5,20<br/>
+ </pre> </blockquote></td> <td> 
+                        <img src="https://lh5.googleusercontent.com/-5H9vWXAXoOg/UacQrP-fGmI/AAAAAAAAAH4/-jjmHr4B2_I/w250-h154-no/ev.barcharts.007.png"> </td> </tr> 
+                    </tbody>
+                </table>
+
+!itemHeightPCT specifies the percentage of available space taken by a bar; its value ranges from 1 to 100.   
+Here are some examples:
+
+<table border="1">
+                    <tbody><tr> <th>Dataset</th> <th>Plot</th> </tr> <tr> <td> <blockquote><pre> 
+ !groups	group 1,group 2,group 3 <br/>
+ !colors	#028482,#7ABA7A,#B76EB8<br/>
+ ## -- let's first of all take 60% of the space ... --<br/>
+ !itemHeightPCT	60<br/>
+ A	8,13,5<br/>
+ B	10,20,7<br/>
+ C	8,9,7<br/>
+ D	20,5,20<br/>
+ </pre> </blockquote></td> <td> 
+                        <img rc="https://lh3.googleusercontent.com/-1ErKQPGOaAA/UacSs_2b8jI/AAAAAAAAAIw/D7t63lPO6rQ/w251-h147-no/ev.barcharts.008.png"> </td> </tr> <tr> <td> <blockquote><pre> 
+ !groups	group 1,group 2,group 3<br/>
+ !colors	#028482,#7ABA7A,#B76EB8<br/>
+ ## -- bar height increases / decreases with increasing / decreasing vertical scale --<br/>
+ ## -- still taking 60% of the space ... --<br/>
+ !itemHeightPCT	60<br/>
+ A	8,13,5<br/>
+ B	10,20,7<br/>
+ C	8,9,7<br/>
+ D	20,5,20<br/>
+ </pre> </blockquote></td> <td> 
+                        <img src="https://lh4.googleusercontent.com/-I0EBFjdpE8g/UacSs-DETlI/AAAAAAAAAIs/GZC5vhgNqN0/w257-h288-no/ev.barcharts.009.png"> </td> </tr> <tr> <td> <blockquote><pre> 
+  ## -- 
+ </pre> </blockquote></td> <td> 
+                        <img src="https://lh4.googleusercontent.com/-kXKuZKK52E0/UacSs0cEVzI/AAAAAAAAAIo/CHhzZlYpnL8/w239-h77-no/ev.barcharts.010.png"> </td> </tr> 
+                    </tbody>
+                </table>
+
+## show data value
+
+First, let's see an example:
+
+the tree :
+
+> (A:0.1,(B:0.2,(C:0.3,D:0.4)100:0.05)100:0.1)90:0.43;
+
+the dataset (copy & paste) :
+
+<table border="1"> 
+                    <tbody><tr> <th>Dataset</th> <th>Plot</th> </tr> <tr> <td> <blockquote><pre> 
+!groups	group 1,group 2,group 3 <br/>
+ !colors	#028482,#7ABA7A,#B76EB8<br/>
+ !title	Example of barplots 4<br/>
+ !plotwidth	200<br/>
+ !itemHeightPCT	80<br/>
+ !grid<br/>
+ !axis<br/>
+ !showLegends	0<br/>
+ !showdataValue	show=1,fontsize=12,fontitalic=1,textalign=end<br/>
+ A	8,13,5<br/>
+ B	10,20,7<br/>
+ C	8,9,7<br/>
+ D	20,5,20<br/>
+ </pre> </blockquote></td> <td> 
+                        <img src="https://lh4.googleusercontent.com/-x_mURCFVgSU/VDLw2BlhwUI/AAAAAAAAAYU/YVAjPASyE4A/w350-h160-no/EvolView__project_-_Documentation__tree_-_for_bars.png"> </td></tr> 
+                    </tbody>
+                </table>
+
+A bit more details on supported features:
+
+![](https://lh6.googleusercontent.com/-uYKom7L9iGk/VDLyD3BfZpI/AAAAAAAAAY4/NiZOJnVTvi4/w452-h16-no/Edit_EvolViewDatasetBars_-_evolgenius_-_Genius_ways_to_perform_evolutionary_analyses_-_Google_Project_Hosting.png)
+
+The 'value' of the 'key' _**!showdataValue**_ can be any combination of the following, separated by a ",":
+
+<table class="wikitable"><tbody><tr><td style="border: 1px solid #ccc; padding: 5px;">  </td><td style="border: 1px solid #ccc; padding: 5px;"> <strong>alternative value</strong> </td><td style="border: 1px solid #ccc; padding: 5px;"> <strong>description</strong> </td></tr> <tr><td style="border: 1px solid #ccc; padding: 5px;"> show = 1 </td><td style="border: 1px solid #ccc; padding: 5px;"> 0 </td><td style="border: 1px solid #ccc; padding: 5px;"> show or hide data values; optional; the data values will be shown if omitted </td></tr> <tr><td style="border: 1px solid #ccc; padding: 5px;"> fontsize=12 </td><td style="border: 1px solid #ccc; padding: 5px;"> any integer </td><td style="border: 1px solid #ccc; padding: 5px;"> set font size; optional; default = 10 </td></tr> <tr><td style="border: 1px solid #ccc; padding: 5px;"> fontcolor=red </td><td style="border: 1px solid #ccc; padding: 5px;"> any value color name </td><td style="border: 1px solid #ccc; padding: 5px;"> set text color; optional; default = black </td></tr> <tr><td style="border: 1px solid #ccc; padding: 5px;"> fontitalic=1 </td><td style="border: 1px solid #ccc; padding: 5px;"> 0 </td><td style="border: 1px solid #ccc; padding: 5px;"> set font italic; optional; default = 0 </td></tr> <tr><td style="border: 1px solid #ccc; padding: 5px;"> textalign=middle </td><td style="border: 1px solid #ccc; padding: 5px;"> start or end </td><td style="border: 1px solid #ccc; padding: 5px;"> set text align; optional; default = middle; see the following examples </td></tr> </tbody>
+                </table>
+
