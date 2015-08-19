@@ -224,3 +224,54 @@ The 'value' of the 'key' _**!showdataValue**_ can be any combination of the foll
 <table class="wikitable"><tbody><tr><td style="border: 1px solid #ccc; padding: 5px;">  </td><td style="border: 1px solid #ccc; padding: 5px;"> <strong>alternative value</strong> </td><td style="border: 1px solid #ccc; padding: 5px;"> <strong>description</strong> </td></tr> <tr><td style="border: 1px solid #ccc; padding: 5px;"> show = 1 </td><td style="border: 1px solid #ccc; padding: 5px;"> 0 </td><td style="border: 1px solid #ccc; padding: 5px;"> show or hide data values; optional; the data values will be shown if omitted </td></tr> <tr><td style="border: 1px solid #ccc; padding: 5px;"> fontsize=12 </td><td style="border: 1px solid #ccc; padding: 5px;"> any integer </td><td style="border: 1px solid #ccc; padding: 5px;"> set font size; optional; default = 10 </td></tr> <tr><td style="border: 1px solid #ccc; padding: 5px;"> fontcolor=red </td><td style="border: 1px solid #ccc; padding: 5px;"> any value color name </td><td style="border: 1px solid #ccc; padding: 5px;"> set text color; optional; default = black </td></tr> <tr><td style="border: 1px solid #ccc; padding: 5px;"> fontitalic=1 </td><td style="border: 1px solid #ccc; padding: 5px;"> 0 </td><td style="border: 1px solid #ccc; padding: 5px;"> set font italic; optional; default = 0 </td></tr> <tr><td style="border: 1px solid #ccc; padding: 5px;"> textalign=middle </td><td style="border: 1px solid #ccc; padding: 5px;"> start or end </td><td style="border: 1px solid #ccc; padding: 5px;"> set text align; optional; default = middle; see the following examples </td></tr> </tbody>
                 </table>
 
+More examples using the same tree above:
+
+<table border="1"> 
+                    <tbody><tr> <th>Dataset</th> <th>Plot</th> </tr> <tr> <td> <pre> 
+!groups	group 1,group 2,group 3
+ !colors	#028482,#7ABA7A,#B76EB8
+ !title	Example of barplots 4
+ !plotwidth	200
+ !itemHeightPCT	80
+ !grid
+ !axis
+ !showLegends	0
+ !showdataValue	show=1,fontsize=12,fontitalic=1,textalign=end,fontcolor=white
+ A	8,13,5
+ B	10,20,7
+ C	8,9,7
+ D	20,5,20
+ </pre> </td> <td> 
+                        <img src="https://lh6.googleusercontent.com/-w_L-89qu89M/VDLtrlgClNI/AAAAAAAAAXs/2ITFC79Mxhs/w359-h175-no/EvolView__project_-_Documentation__tree_-_for_bars.png"></td></tr> <tr> <td colspan="2"> <b> ###  text align == end in circular mode ### </b> </td> </tr> <tr> <td> <pre> 
+!groups	group 1,group 2,group 3
+ !colors	#028482,#7ABA7A,#B76EB8
+ !title	Example of barplots 4
+ !plotwidth	200
+ !itemHeightPCT	80
+ !grid
+ !axis
+ !showLegends	0
+ !showdataValue	show=1,fontsize=12,fontitalic=1,textalign=end,fontcolor=white
+ A	8,13,5
+ B	10,20,7
+ C	8,9,7
+ D	20,5,20
+ </pre> </td> <td> 
+                        <img src="https://lh3.googleusercontent.com/-h5eFtH3ezNU/VDL2ZTVYUDI/AAAAAAAAAZs/1rqw2TIvGlQ/w546-h429-no/EvolView__project_-_Documentation__tree_-_for_bars.png"></td></tr> <tr> <td colspan="2"> <b> ###  text align == start in circular mode ### </b> </td> </tr> <tr> <td> <pre> 
+!groups	group 1,group 2,group 3
+ !colors	#028482,#7ABA7A,#B76EB8
+ !title	Example of barplots 4
+ !plotwidth	200
+ !itemHeightPCT	80
+ !grid
+ !axis
+ !showLegends	0
+ !showdataValue	show=1,fontsize=12,fontitalic=1,textalign=start,fontcolor=white
+ A	8,13,5
+ B	10,20,7
+ C	8,9,7
+ D	20,5,20
+ </pre> </td> <td> 
+                        <img src="https://lh5.googleusercontent.com/-eJj7i2tmmHk/VDL2vpSR0_I/AAAAAAAAAZ0/0KHtCgp_shg/w542-h429-no/EvolView__project_-_Documentation__tree_-_for_bars.png"></td></tr> 
+                    </tbody>
+                </table>
