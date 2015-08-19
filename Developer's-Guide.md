@@ -28,7 +28,7 @@ For each release, we suggest the developers to finish these test:
 
 ### Test Workflow
 
-1. System Test
+A. System Test
 
 * Create a new user(Sing up)
 * Sign in
@@ -37,18 +37,18 @@ For each release, we suggest the developers to finish these test:
 * Check if E-mail sending OK
 * Change password again with "Acoount Settings"
 
-2. Tree Test
+B. Tree Test
 * Input this tree : ((a:1,b):3,(c:1,(d:1,e:3):1):2);
 * Check if leaf node 'b' disappears
 * Check if Bootstrap parsed OK
 * If everything OK, delete this tree
 
-3. Test Dataset
+C. Test Dataset
 * Input this tree : 
 * Input this dataset : 
 * Check if graphics OK
 
-4. Test Export
+D. Test Export
 * Export tree in original NWK format
 * Export tree in other text data format
 * Export tree in SVG vector graphics
