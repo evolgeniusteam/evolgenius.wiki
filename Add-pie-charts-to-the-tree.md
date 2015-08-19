@@ -4,6 +4,8 @@ First of all, some pie charts; the pies will be displayed on the tree branches.
 
 click the "piechart" icon on the "Annotation upload" tab:   
 copy and paste the following to the text box of the popup dialog box:
+
+![](https://www.evernote.com/shard/s130/sh/3ebdf7e2-15d2-456a-beb1-0e01926ab929/5e12e9e9b054d46c373b105c18fac620/res/9a09f1cc-7a56-42a6-8c1e-b21c4006b839/skitch.png)
  
 >  \## created at may 25, 2011   
 >  \## before the 'data section', now we have a new section that contains    
@@ -22,3 +24,5 @@ copy and paste the following to the text box of the popup dialog box:
  
 
 and now we have pie charts displayed on the tree branches	
+
+![](https://www.evernote.com/shard/s130/sh/582fc8a3-e037-4bb3-9223-91ddf5d2c14c/0626a1cf68b9ff349600d7e03c55772c/res/be232f3e-e787-4ea3-a845-1d37e54c7cd1/skitch.png)
