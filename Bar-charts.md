@@ -227,7 +227,7 @@ The 'value' of the 'key' _**!showdataValue**_ can be any combination of the foll
 More examples using the same tree above:
 
 <table border="1"> 
-                    <tbody><tr> <th>Dataset</th> <th>Plot</th> </tr> <tr> <td>  
+                    <tbody><tr> <th width=50%>Dataset</th> <th width=50%>Plot</th> </tr> <tr> <td>  
 !groups	group 1,group 2,group 3 <br/>
  !colors	#028482,#7ABA7A,#B76EB8<br/>
  !title	Example of barplots 4<br/>
@@ -275,6 +275,5 @@ More examples using the same tree above:
                         <img src="https://lh5.googleusercontent.com/-eJj7i2tmmHk/VDL2vpSR0_I/AAAAAAAAAZ0/0KHtCgp_shg/w542-h429-no/EvolView__project_-_Documentation__tree_-_for_bars.png"></td></tr> 
                     </tbody>
                 </table>
-
 
 
