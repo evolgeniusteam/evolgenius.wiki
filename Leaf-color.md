@@ -24,6 +24,7 @@ Again, we use the same tree as example:
 the first column dictates where the data to be plotted. It usually contains the name of a leaf node, or two leaf names separated by a ','.    
 * one single leaf name dictates that the data will be plotted on / next to / under the leaf or the branch connecting directly to the leaf node
 * two leaf names are often used in combination with an 'ad' at the third column; see the section 'third column' for more details.
+
 For example:   
 * chicken
 * mouse,human
