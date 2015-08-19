@@ -51,7 +51,7 @@ the tree :
 
 > (A:0.1,(B:0.2,(C:0.3,D:0.4)100:0.05)100:0.1)90:0.43;
 
-<table border="1"> <tbody><tr> <th>Dataset</th> <th>Plot</th> </tr> <tr> <td> <blockquote> 
+<table border="1"> <tbody><tr> <th>Dataset</th> <th>Plot</th> </tr> <tr> <td>  
  ##barplots<br/>   
  !groups	2009,2010,2011   <br/>
  !colors	lightblue,yellow,green<br/>   
@@ -63,22 +63,22 @@ the tree :
  B	10,20,1   <br/>
  C	8,9,2   <br/>
  D	20,3,4   <br/>
-</blockquote></td> <td> 
-                    <img src="https://www.evernote.com/shard/s130/sh/4d3d4285-50f2-46a7-9262-0241232e0da7/06693da8232dc7b49a06b83f88ad9a16/res/54f2b7fb-3cc3-4e9a-9490-cec0a681767c/skitch.png"> </td></tr> <tr><td> <blockquote>
+</td> <td> 
+                    <img src="https://www.evernote.com/shard/s130/sh/4d3d4285-50f2-46a7-9262-0241232e0da7/06693da8232dc7b49a06b83f88ad9a16/res/54f2b7fb-3cc3-4e9a-9490-cec0a681767c/skitch.png"> </td></tr> <tr><td> 
  ## turn grid on   <br/>
  !grid   <br/>
-</blockquote></td> <td> 
-                    <img src="https://www.evernote.com/shard/s130/sh/0aac8ff7-d1f2-47c1-8a0d-65dd38042467/54729bc99c598a52a72ebec537444607/res/eadcb4b7-26e5-4549-b2cd-89f11a939108/skitch.png"> </td></tr> <tr><td> <blockquote> 
+</td> <td> 
+                    <img src="https://www.evernote.com/shard/s130/sh/0aac8ff7-d1f2-47c1-8a0d-65dd38042467/54729bc99c598a52a72ebec537444607/res/eadcb4b7-26e5-4549-b2cd-89f11a939108/skitch.png"> </td></tr> <tr><td>  
  ## turn grid on   <br/>
  ## align individual columns   <br/>
  !grid   <br/>
  !align   <br/>
-</blockquote></td><td> 
-                    <img src="https://www.evernote.com/shard/s130/sh/02ca202c-273a-4ea8-a9f9-6bb27c695edb/9b4ddc6845a59fbcb9c0d442bda9acb5/res/5b3d127b-c0fe-4309-a0f1-2ccfadae5e30/skitch.png"> </td></tr> <tr><td> <blockquote> 
+</td><td> 
+                    <img src="https://www.evernote.com/shard/s130/sh/02ca202c-273a-4ea8-a9f9-6bb27c695edb/9b4ddc6845a59fbcb9c0d442bda9acb5/res/5b3d127b-c0fe-4309-a0f1-2ccfadae5e30/skitch.png"> </td></tr> <tr><td>  
  ## fan plot of the bars in circular mode   <br/>
  !Fanplot   <br/>
-</blockquote></td><td> 
-                    <img src="https://www.evernote.com/shard/s130/sh/7bc87909-f53e-405c-a36b-8e523607db36/b8f92e82314be695bda4964534d4ec83/res/c59ce1f2-b19a-40fc-84c3-4a020ecd9ad4/skitch.png"> </td></tr> <tr><td> <blockquote> 
+</td><td> 
+                    <img src="https://www.evernote.com/shard/s130/sh/7bc87909-f53e-405c-a36b-8e523607db36/b8f92e82314be695bda4964534d4ec83/res/c59ce1f2-b19a-40fc-84c3-4a020ecd9ad4/skitch.png"> </td></tr> <tr><td>  
  ## grid and grid label   <br/>
  !groups	group 1,group 2,group 3   <br/>
  !colors	#028482,#7ABA7A,#B76EB8   <br/>
@@ -88,8 +88,8 @@ the tree :
  B	10,20,7   <br/>
  C	8,9,7   <br/>
  D	20,5,20   <br/>
-</blockquote></td><td> 
-                    <img src="https://lh3.googleusercontent.com/-BQuJsUwk0hw/Uab1vRYZPII/AAAAAAAAAGQ/5EFFsRaGTNA/w394-h339-no/ev.barcharts.004.png"> </td></tr> <tr><td> <blockquote> 
+</td><td> 
+                    <img src="https://lh3.googleusercontent.com/-BQuJsUwk0hw/Uab1vRYZPII/AAAAAAAAAGQ/5EFFsRaGTNA/w394-h339-no/ev.barcharts.004.png"> </td></tr> <tr><td>  
  ## fan plot of the bars in circular mode   <br/>
  ## and align individual columns   <br/>
  !groups	group 1,group 2,group 3 <br/>  
@@ -100,7 +100,7 @@ the tree :
  B	10,20,7   <br/>
  C	8,9,7   <br/>
  D	20,5,20   <br/>
-</blockquote></td><td>
+</td><td>
                     <img src="https://lh3.googleusercontent.com/-XcbQV79KtWw/Uab0LHLJCgI/AAAAAAAAAFk/tG07W3EVTOc/w394-h336-no/ev.barcharts.003.png"> </td></tr> 
                     </tbody>
                 </table>
@@ -116,7 +116,7 @@ By default, the height of an individual bar is 10 pixel, it can be changed using
 Here are some examples:
 
 <table border="1">
-                    <tbody><tr> <th>Dataset</th> <th>Plot</th> </tr> <tr> <td> <blockquote><pre> 
+                    <tbody><tr> <th>Dataset</th> <th>Plot</th> </tr> <tr> <td>  
  !groups	group 1,group 2,group 3 <br/>
  !colors	#028482,#7ABA7A,#B76EB8<br/>
  ## -- set height for individual bars --<br/>
@@ -126,8 +126,8 @@ Here are some examples:
  B	10,20,7<br/>
  C	8,9,7<br/>
  D	20,5,20<br/>
- </pre> </blockquote></td> <td> 
-                        <img src="https://lh3.googleusercontent.com/-y7rmzaiO4nI/UacOYgftrFI/AAAAAAAAAHI/tOjO8LAYngw/w242-h155-no/ev.barcharts.005.png"> </td> </tr> <tr> <td> <blockquote><pre> 
+  </td> <td> 
+                        <img src="https://lh3.googleusercontent.com/-y7rmzaiO4nI/UacOYgftrFI/AAAAAAAAAHI/tOjO8LAYngw/w242-h155-no/ev.barcharts.005.png"> </td> </tr> <tr> <td>  
  !groups	group 1,group 2,group 3<br/>
  !colors	#028482,#7ABA7A,#B76EB8<br/>
  ## -- now we change the height to 20 --<br/>
@@ -136,8 +136,8 @@ Here are some examples:
  B	10,20,7<br/>
  C	8,9,7<br/>
  D	20,5,20<br/>
- </pre> </blockquote></td> <td> 
-                        <img src="https://lh3.googleusercontent.com/-RUCmnMRaN6g/UacOYiheQ0I/AAAAAAAAAHE/7QgVnpUNsLA/w239-h150-no/ev.barcharts.006.png"> </td> </tr> <tr> <td> <blockquote><pre> 
+  </td> <td> 
+                        <img src="https://lh3.googleusercontent.com/-RUCmnMRaN6g/UacOYiheQ0I/AAAAAAAAAHE/7QgVnpUNsLA/w239-h150-no/ev.barcharts.006.png"> </td> </tr> <tr> <td>  
  !groups	group 1,group 2,group 3<br/>
  !colors	#028482,#7ABA7A,#B76EB8<br/>
  ## -- if the pixel height is larger than the available space, <br/>
@@ -148,7 +148,7 @@ Here are some examples:
  B	10,20,7<br/>
  C	8,9,7<br/>
  D	20,5,20<br/>
- </pre> </blockquote></td> <td> 
+  </td> <td> 
                         <img src="https://lh5.googleusercontent.com/-5H9vWXAXoOg/UacQrP-fGmI/AAAAAAAAAH4/-jjmHr4B2_I/w250-h154-no/ev.barcharts.007.png"> </td> </tr> 
                     </tbody>
                 </table>
@@ -157,7 +157,7 @@ Here are some examples:
 Here are some examples:
 
 <table border="1">
-                    <tbody><tr> <th>Dataset</th> <th>Plot</th> </tr> <tr> <td> <blockquote><pre> 
+                    <tbody><tr> <th>Dataset</th> <th>Plot</th> </tr> <tr> <td>  
  !groups	group 1,group 2,group 3 <br/>
  !colors	#028482,#7ABA7A,#B76EB8<br/>
  ## -- let's first of all take 60% of the space ... --<br/>
@@ -166,8 +166,8 @@ Here are some examples:
  B	10,20,7<br/>
  C	8,9,7<br/>
  D	20,5,20<br/>
- </pre> </blockquote></td> <td> 
-                        <img rc="https://lh3.googleusercontent.com/-1ErKQPGOaAA/UacSs_2b8jI/AAAAAAAAAIw/D7t63lPO6rQ/w251-h147-no/ev.barcharts.008.png"> </td> </tr> <tr> <td> <blockquote><pre> 
+  </td> <td> 
+                        <img rc="https://lh3.googleusercontent.com/-1ErKQPGOaAA/UacSs_2b8jI/AAAAAAAAAIw/D7t63lPO6rQ/w251-h147-no/ev.barcharts.008.png"> </td> </tr> <tr> <td>  
  !groups	group 1,group 2,group 3<br/>
  !colors	#028482,#7ABA7A,#B76EB8<br/>
  ## -- bar height increases / decreases with increasing / decreasing vertical scale --<br/>
@@ -177,10 +177,10 @@ Here are some examples:
  B	10,20,7<br/>
  C	8,9,7<br/>
  D	20,5,20<br/>
- </pre> </blockquote></td> <td> 
-                        <img src="https://lh4.googleusercontent.com/-I0EBFjdpE8g/UacSs-DETlI/AAAAAAAAAIs/GZC5vhgNqN0/w257-h288-no/ev.barcharts.009.png"> </td> </tr> <tr> <td> <blockquote><pre> 
+  </td> <td> 
+                        <img src="https://lh4.googleusercontent.com/-I0EBFjdpE8g/UacSs-DETlI/AAAAAAAAAIs/GZC5vhgNqN0/w257-h288-no/ev.barcharts.009.png"> </td> </tr> <tr> <td>  
   ## -- 
- </pre> </blockquote></td> <td> 
+  </td> <td> 
                         <img src="https://lh4.googleusercontent.com/-kXKuZKK52E0/UacSs0cEVzI/AAAAAAAAAIo/CHhzZlYpnL8/w239-h77-no/ev.barcharts.010.png"> </td> </tr> 
                     </tbody>
                 </table>
@@ -196,7 +196,7 @@ the tree :
 the dataset (copy & paste) :
 
 <table border="1"> 
-                    <tbody><tr> <th>Dataset</th> <th>Plot</th> </tr> <tr> <td> <blockquote><pre> 
+                    <tbody><tr> <th>Dataset</th> <th>Plot</th> </tr> <tr> <td>  
 !groups	group 1,group 2,group 3 <br/>
  !colors	#028482,#7ABA7A,#B76EB8<br/>
  !title	Example of barplots 4<br/>
@@ -210,7 +210,7 @@ the dataset (copy & paste) :
  B	10,20,7<br/>
  C	8,9,7<br/>
  D	20,5,20<br/>
- </pre> </blockquote></td> <td> 
+  </td> <td> 
                         <img src="https://lh4.googleusercontent.com/-x_mURCFVgSU/VDLw2BlhwUI/AAAAAAAAAYU/YVAjPASyE4A/w350-h160-no/EvolView__project_-_Documentation__tree_-_for_bars.png"> </td></tr> 
                     </tbody>
                 </table>
