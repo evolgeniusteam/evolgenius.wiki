@@ -40,7 +40,7 @@ The following we will provide you some examples. You can copy & paste the tree a
 
 **dataset 1: "Duplication"**
 
->  ## for evolview; Yeast   
+>  \## for evolview; Yeast   
 >  !Groups	WGD,SSD   
 >  !colors	#9F0251,#4D8963   
 >  !legendstyle	circle   
@@ -68,8 +68,8 @@ _**important:**_
 
 **dataset 2: overlap with other duplicates**
 
-> # for evolview; Yeast   
->  ## created at may 25, 2011   
+> \# for evolview; Yeast   
+>  \## created at may 25, 2011   
 >  !Groups	WGD-O,WGD-N,SSD-O,SSD-N   
 >  !colors	#9F0251,#f88ef9,#effc00,#4D8963   
 >  !legendstyle	circle   
@@ -91,9 +91,9 @@ _**important:**_
 
 First, let's see an example using the same tree as above:
 
-> ## for evolview; Yeast   
->  ## by weihua chen; use Nature data   
->  ## created at may 25, 2011   
+> \## for evolview; Yeast   
+>  \## by weihua chen; use Nature data   
+>  \## created at may 25, 2011   
 >  !Groups	WGD-O,WGD-N,SSD-O,SSD_N   
 >  !colors	#9F0251,#f88ef9,#effc00,#4D8963   
 >  !legendstyle	rect   
