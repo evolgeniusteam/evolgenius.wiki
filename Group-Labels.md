@@ -89,7 +89,8 @@ chicken	  text=cute by itself <br/>
  mouse,rat	text=rodent<br/>
  chimp,human	text=mammal<br/>
                     </p></td> <td> <img src="https://lh5.googleusercontent.com/-sFSaBg3mBrE/VI6kRwGGoiI/AAAAAAAAAck/1Cr73k13QdM/w284-h273-no/EvolView__project_-_Admin__tree_-_group_label.png"> </td></tr> <tr><td>
-# group label ; color applies to both the group labels and lines ...<br/>
+# group label ; <br/>
+# color applies to both the group labels and lines ...<br/>
  !GroupLabel	color=red<br/>
  chicken	  text=cute by itself<br/>
  mouse,rat	text=rodent<br/>
@@ -101,15 +102,17 @@ chicken	  text=cute by itself <br/>
  mouse,rat	text=rodent<br/>
  chimp,human	text=mammal<br/>
                      <p></p><p></p></td><td> <img src="https://lh6.googleusercontent.com/-d3Ic9IoKcns/VI6kVTDlSfI/AAAAAAAAAc0/cvdkCul3pnc/w286-h231-no/EvolView__project_-_Admin__tree_-_group_label.png"> </td></tr> <tr><td> <p></p><p></p>
-# group label ; a more complicated example<br/>
+# group label ; <br/>
+# a more complicated example<br/>
  !GroupLabel	color=red,fontcolor=#0000FF,<br/>fontsize=20,fontitalic=1,<br/>textalign=start,textorientation=horizontal,<br/>linewidth=2<br/>
  chicken	  text=cute by itself<br/>
  mouse,rat	text=rodent<br/>
  chimp,human	text=mammal<br/>
                      <p></p><p></p></td><td> <img src="https://lh4.googleusercontent.com/-UBIKDKl-1s0/VI6kXT3zLAI/AAAAAAAAAc8/ocsysQV9H80/w332-h240-no/EvolView__project_-_Admin__tree_-_group_label.png"> </td></tr> <tr> <td colspan="2"> 
 <b> ###  textalign=start|end|middle ### </b> </td> </tr> <tr><td>  
-## by default group labels are placed at the middle of the group line; the positions can be 
- ## specified using textalign with one of the three options: start, end or middle<br/>
+## by default group labels are placed at the middle of the group line; <br/>
+## the positions can be specified using textalign <br/>
+## with one of the three options: start, end or middle<br/>
  !GroupLabel	textalign=end<br/>
  chicken	  text=cute by itself<br/>
  mouse,rat	text=rodent<br/>
@@ -132,7 +135,7 @@ chicken	  text=cute by itself <br/>
                      </td><td> <img src="https://lh3.googleusercontent.com/-2iDrXU944Kk/VI6kjHsbeRI/AAAAAAAAAdk/Q2fVzcQdn3o/w282-h279-no/EvolView__project_-_Admin__tree_-_group_label.png"> </td></tr> <tr> <td colspan="2"> <b> ## by default, the settings in GroupLabel will be applied to all group labels, however, they could be overridden by local settings </b> </td> </tr> <tr><td>  !grouplabel	color=pink,show=1,<br/>fontsize=14,fontitalic=0,<br/>textalign=middle,textorientation=horizontal,<br/>linewidth=2<br/>
  chicken	text=cute by itself,linewidth=4<br/>
  mouse,rat	text=rodent,linecolor=darkgrey,<br/>fontcolor=purple,linestyle=dashed,<br/>textalign=middle<br/>
- chimp,human	text=mammal,color=darkgreen,textorientation=vertical,linewidth=4,fontsize=16,textalign=end<br/>
+ chimp,human	text=mammal,color=darkgreen,<br/>textorientation=vertical,linewidth=4,<br/>fontsize=16,textalign=end<br/>
                      </td><td> <img src="https://lh3.googleusercontent.com/-GUpAVHEAy1I/VI6kkl93gPI/AAAAAAAAAds/CH7ctFQ1pso/w345-h400-no/EvolView__project_-_Admin__tree_-_group_label.png"> </td></tr> <tr> <td colspan="2"> <b> ## change margin using marginPCT (case insensitive) </b> </td> </tr> <tr><td>  !grouplabel	marginPCT=0.01
                      </td><td> <img src="https://www.evernote.com/shard/s130/sh/7ee9b6c8-a4a6-4087-9c4d-871565c69b42/4d255a01f639c0db37c6e70e1b3eb05f/res/e9d1d846-247d-4d03-b09d-95f808f15dac/skitch.png"> </td></tr> </tbody>
                 </table>
