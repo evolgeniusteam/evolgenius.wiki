@@ -54,26 +54,26 @@ _**copy & paste the datasets to your tree to see the results**_
 Let's first showcase the the rest four visualization styles:
 
 <table border="1"> <tbody><tr><th>Dataset</th><th>Plot</th></tr> <tr> <td colspan="2"> <b> style=2 </b> </td> </tr> <tr> <td>  
-!grouplabel	style=2,color=pink,show=1,marginPCT=0.05,<br/>fontsize=14,fontcolor=white,fontitalic=0,<br/>textalign=middle,textorientation=horizontal,linewidth=2 <br/>
+!grouplabel	style=2,color=pink,<br/>show=1,marginPCT=0.05,<br/>fontsize=14,fontcolor=white,<br/>fontitalic=0,textalign=middle,<br/>textorientation=horizontal,linewidth=2 <br/>
  !op	0.8<br/>
  chicken	bkcolor=#404AC3,text=chicken<br/>
  mouse,rat	bkcolor=green,text=rodent,fontcolor=darkred<br/>
- chimp,human	bkcolor=#BE4144,text=mammal,textorientation=vertical,linewidth=4,fontsize=16<br/>
-                     </td> <td> <img src="https://www.evernote.com/shard/s130/sh/8b08dc8c-ac57-49a2-8399-1edb8507d6dd/3f28630991149d479c7cfa3a027ea7b4/res/c1226bac-017d-4b46-af6c-f6a83d664b4b/skitch.png"> </td> </tr> <tr> <td colspan="2"> <b> style=3; here the background color box will start at the position of the last common ancestor of the specified leaf nodes </b> </td> </tr> <tr><td>    !grouplabel	style=3,color=pink,show=1,marginPCT=0.05,fontsize=14,fontcolor=white,fontitalic=0,<br/>textalign=middle,textorientation=horizontal,linewidth=2<br/>
+ chimp,human	bkcolor=#BE4144,text=mammal,<br/>textorientation=vertical,linewidth=4,<br/>fontsize=16<br/>
+                     </td> <td> <img src="https://www.evernote.com/shard/s130/sh/8b08dc8c-ac57-49a2-8399-1edb8507d6dd/3f28630991149d479c7cfa3a027ea7b4/res/c1226bac-017d-4b46-af6c-f6a83d664b4b/skitch.png"> </td> </tr> <tr> <td colspan="2"> <b> style=3; here the background color box will start at the position of the last common ancestor of the specified leaf nodes </b> </td> </tr> <tr><td>    !grouplabel	style=3,color=pink,<br/>show=1,marginPCT=0.05,<br/>fontsize=14,fontcolor=white,<br/>fontitalic=0,textalign=middle,<br/>textorientation=horizontal,linewidth=2<br/>
  !op	0.8<br/>
  chicken	bkcolor=#404AC3,text=chicken<br/>
  mouse	bkcolor=green,text=rodent,fontcolor=darkred<br/>
- rat,human	bkcolor=#BE4144,text=mammal,textorientation=vertical,linewidth=4,fontsize=16<br/>
-                     </td> <td> <img src="https://www.evernote.com/shard/s130/sh/0087e56a-7619-43b9-91e2-954d887797ad/0f6ba85ee2bd7f41abe509b34c8fb706/res/33f41a1f-e217-44ad-969b-a53bca51b83e/skitch.png"> </td> </tr> <tr> <td colspan="2"> <b> style=4; here the background color box will start before the root </b> </td> </tr> <tr><td>    !grouplabel	style=4,color=pink,show=1,marginPCT=0.05,fontsize=14,fontcolor=white,fontitalic=0,<br/>textalign=middle,textorientation=horizontal,linewidth=2<br/>
+ rat,human	bkcolor=#BE4144,text=mammal,<br/>textorientation=vertical,linewidth=4,<br/>fontsize=16<br/>
+                     </td> <td> <img src="https://www.evernote.com/shard/s130/sh/0087e56a-7619-43b9-91e2-954d887797ad/0f6ba85ee2bd7f41abe509b34c8fb706/res/33f41a1f-e217-44ad-969b-a53bca51b83e/skitch.png"> </td> </tr> <tr> <td colspan="2"> <b> style=4; here the background color box will start before the root </b> </td> </tr> <tr><td>    !grouplabel	style=4,color=pink,<br/>show=1,marginPCT=0.05,<br/>fontsize=14,fontcolor=white,<br/>fontitalic=0,textalign=middle,<br/>textorientation=horizontal,linewidth=2<br/>
  !op	0.8<br/>
  chicken	bkcolor=#404AC3,text=chicken<br/>
  mouse	bkcolor=green,text=rodent,fontcolor=darkred<br/>
- rat,human	bkcolor=#BE4144,text=mammal,textorientation=vertical,linewidth=4,fontsize=16<br/>
-                     </td> <td> <img src="https://www.evernote.com/shard/s130/sh/76d4bc00-a040-4043-b9ea-1e8e915c584c/30189684be40c0a423d474b1f414ba3f/res/506a9c1b-faa6-4541-b62c-9ebbad86199e/skitch.png"> </td> </tr> <tr> <td colspan="2"> <b> style=5; here the group labels will be drawn on the left of the tree; in circular mode this wouldn't work so it'll be plotted as style = 4  </b> </td> </tr> <tr><td>    !grouplabel	style=5,color=pink,show=1,marginPCT=0.05,fontsize=14,fontcolor=white,fontitalic=0,<br/>textalign=middle,textorientation=horizontal,linewidth=2<br/>
+ rat,human	bkcolor=#BE4144,text=mammal,<br/>textorientation=vertical,linewidth=4,<br/>fontsize=16<br/>
+                     </td> <td> <img src="https://www.evernote.com/shard/s130/sh/76d4bc00-a040-4043-b9ea-1e8e915c584c/30189684be40c0a423d474b1f414ba3f/res/506a9c1b-faa6-4541-b62c-9ebbad86199e/skitch.png"> </td> </tr> <tr> <td colspan="2"> <b> style=5; here the group labels will be drawn on the left of the tree; in circular mode this wouldn't work so it'll be plotted as style = 4  </b> </td> </tr> <tr><td>    !grouplabel	style=5,color=pink,<br/>show=1,marginPCT=0.05,<br/>fontsize=14,fontcolor=white,<br/>fontitalic=0,textalign=middle,<br/>textorientation=horizontal,linewidth=2<br/>
  !op	0.8<br/>
  chicken	bkcolor=#404AC3,text=chicken<br/>
  mouse	bkcolor=green,text=rodent,fontcolor=darkred<br/>
- rat,human	bkcolor=#BE4144,text=mammal,textorientation=vertical,linewidth=4,fontsize=16<br/>
+ rat,human	bkcolor=#BE4144,text=mammal,<br/>textorientation=vertical,linewidth=4,<br/>fontsize=16<br/>
                      </td> <td> <img src="https://www.evernote.com/shard/s130/sh/430214d8-0f05-41d3-ba34-ba0a73a510d2/6e3ce7810b2c8125f3d5a1758f358a0b/res/1360fdde-eef6-49de-be23-37201b573cf5/skitch.png"> </td> </tr> </tbody>
                 </table>
 
@@ -102,7 +102,7 @@ chicken	  text=cute by itself <br/>
  chimp,human	text=mammal<br/>
                      <p></p><p></p></td><td> <img src="https://lh6.googleusercontent.com/-d3Ic9IoKcns/VI6kVTDlSfI/AAAAAAAAAc0/cvdkCul3pnc/w286-h231-no/EvolView__project_-_Admin__tree_-_group_label.png"> </td></tr> <tr><td> <p></p><p></p>
 # group label ; a more complicated example<br/>
- !GroupLabel	color=red,fontcolor=#0000FF,fontsize=20,fontitalic=1,<br/>textalign=start,textorientation=horizontal,linewidth=2<br/>
+ !GroupLabel	color=red,fontcolor=#0000FF,<br/>fontsize=20,fontitalic=1,<br/>textalign=start,textorientation=horizontal,<br/>linewidth=2<br/>
  chicken	  text=cute by itself<br/>
  mouse,rat	text=rodent<br/>
  chimp,human	text=mammal<br/>
@@ -129,9 +129,9 @@ chicken	  text=cute by itself <br/>
  chicken	  text=cute by itself<br/>
  mouse,rat	text=rodent<br/>
  chimp,human	text=mammal<br/>
-                     </td><td> <img src="https://lh3.googleusercontent.com/-2iDrXU944Kk/VI6kjHsbeRI/AAAAAAAAAdk/Q2fVzcQdn3o/w282-h279-no/EvolView__project_-_Admin__tree_-_group_label.png"> </td></tr> <tr> <td colspan="2"> <b> ## by default, the settings in GroupLabel will be applied to all group labels, however, they could be overridden by local settings </b> </td> </tr> <tr><td>  !grouplabel	color=pink,show=1,fontsize=14,fontitalic=0,textalign=middle,<br/>textorientation=horizontal,linewidth=2<br/>
+                     </td><td> <img src="https://lh3.googleusercontent.com/-2iDrXU944Kk/VI6kjHsbeRI/AAAAAAAAAdk/Q2fVzcQdn3o/w282-h279-no/EvolView__project_-_Admin__tree_-_group_label.png"> </td></tr> <tr> <td colspan="2"> <b> ## by default, the settings in GroupLabel will be applied to all group labels, however, they could be overridden by local settings </b> </td> </tr> <tr><td>  !grouplabel	color=pink,show=1,<br/>fontsize=14,fontitalic=0,<br/>textalign=middle,textorientation=horizontal,<br/>linewidth=2<br/>
  chicken	text=cute by itself,linewidth=4<br/>
- mouse,rat	text=rodent,linecolor=darkgrey,fontcolor=purple,linestyle=dashed,textalign=middle<br/>
+ mouse,rat	text=rodent,linecolor=darkgrey,<br/>fontcolor=purple,linestyle=dashed,<br/>textalign=middle<br/>
  chimp,human	text=mammal,color=darkgreen,textorientation=vertical,linewidth=4,fontsize=16,textalign=end<br/>
                      </td><td> <img src="https://lh3.googleusercontent.com/-GUpAVHEAy1I/VI6kkl93gPI/AAAAAAAAAds/CH7ctFQ1pso/w345-h400-no/EvolView__project_-_Admin__tree_-_group_label.png"> </td></tr> <tr> <td colspan="2"> <b> ## change margin using marginPCT (case insensitive) </b> </td> </tr> <tr><td>  !grouplabel	marginPCT=0.01
                      </td><td> <img src="https://www.evernote.com/shard/s130/sh/7ee9b6c8-a4a6-4087-9c4d-871565c69b42/4d255a01f639c0db37c6e70e1b3eb05f/res/e9d1d846-247d-4d03-b09d-95f808f15dac/skitch.png"> </td></tr> </tbody>
