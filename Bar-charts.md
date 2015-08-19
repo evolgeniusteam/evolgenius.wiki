@@ -52,55 +52,55 @@ the tree :
 > (A:0.1,(B:0.2,(C:0.3,D:0.4)100:0.05)100:0.1)90:0.43;
 
 <table border="1"> <tbody><tr> <th>Dataset</th> <th>Plot</th> </tr> <tr> <td> <blockquote> 
- ##barplots   
- !groups	2009,2010,2011   
- !colors	lightblue,yellow,green   
- !showLegends	1   
- !plotwidth	100   
- !style	rect   
- !title	an example of bar plots   
- A	2,3,1   
- B	10,20,1   
- C	8,9,2   
- D	20,3,4   
+ ##barplots<br/>   
+ !groups	2009,2010,2011   <br/>
+ !colors	lightblue,yellow,green<br/>   
+ !showLegends	1   <br/>
+ !plotwidth	100   <br/>
+ !style	rect   <br/>
+ !title	an example of bar plots   <br/>
+ A	2,3,1   <br/>
+ B	10,20,1   <br/>
+ C	8,9,2   <br/>
+ D	20,3,4   <br/>
 </blockquote></td> <td> 
                     <img src="https://www.evernote.com/shard/s130/sh/4d3d4285-50f2-46a7-9262-0241232e0da7/06693da8232dc7b49a06b83f88ad9a16/res/54f2b7fb-3cc3-4e9a-9490-cec0a681767c/skitch.png"> </td></tr> <tr><td> <blockquote>
- ## turn grid on   
- !grid   
+ ## turn grid on   <br/>
+ !grid   <br/>
 </blockquote></td> <td> 
                     <img src="https://www.evernote.com/shard/s130/sh/0aac8ff7-d1f2-47c1-8a0d-65dd38042467/54729bc99c598a52a72ebec537444607/res/eadcb4b7-26e5-4549-b2cd-89f11a939108/skitch.png"> </td></tr> <tr><td> <blockquote> 
- ## turn grid on   
- ## align individual columns   
- !grid   
- !align   
+ ## turn grid on   <br/>
+ ## align individual columns   <br/>
+ !grid   <br/>
+ !align   <br/>
 </blockquote></td><td> 
                     <img src="https://www.evernote.com/shard/s130/sh/02ca202c-273a-4ea8-a9f9-6bb27c695edb/9b4ddc6845a59fbcb9c0d442bda9acb5/res/5b3d127b-c0fe-4309-a0f1-2ccfadae5e30/skitch.png"> </td></tr> <tr><td> <blockquote> 
- ## fan plot of the bars in circular mode   
- !Fanplot   
+ ## fan plot of the bars in circular mode   <br/>
+ !Fanplot   <br/>
 </blockquote></td><td> 
                     <img src="https://www.evernote.com/shard/s130/sh/7bc87909-f53e-405c-a36b-8e523607db36/b8f92e82314be695bda4964534d4ec83/res/c59ce1f2-b19a-40fc-84c3-4a020ecd9ad4/skitch.png"> </td></tr> <tr><td> <blockquote> 
- ## grid and grid label   
- !groups	group 1,group 2,group 3   
- !colors	#028482,#7ABA7A,#B76EB8   
- !grid   
- !gridlabel   
- A	8,13,5   
- B	10,20,7   
- C	8,9,7   
- D	20,5,20   
+ ## grid and grid label   <br/>
+ !groups	group 1,group 2,group 3   <br/>
+ !colors	#028482,#7ABA7A,#B76EB8   <br/>
+ !grid   <br/>
+ !gridlabel   <br/>
+ A	8,13,5   <br/>
+ B	10,20,7   <br/>
+ C	8,9,7   <br/>
+ D	20,5,20   <br/>
 </blockquote></td><td> 
                     <img src="https://lh3.googleusercontent.com/-BQuJsUwk0hw/Uab1vRYZPII/AAAAAAAAAGQ/5EFFsRaGTNA/w394-h339-no/ev.barcharts.004.png"> </td></tr> <tr><td> <blockquote> 
- ## fan plot of the bars in circular mode   
- ## and align individual columns   
- !groups	group 1,group 2,group 3   
- !colors	#028482,#7ABA7A,#B76EB8   
- !fanplot   
- !align   
- A	8,13,5   
- B	10,20,7   
- C	8,9,7   
- D	20,5,20   
-</blockquote></td><td> 
+ ## fan plot of the bars in circular mode   <br/>
+ ## and align individual columns   <br/>
+ !groups	group 1,group 2,group 3 <br/>  
+ !colors	#028482,#7ABA7A,#B76EB8   <br/>
+ !fanplot   <br/>
+ !align   <br/>
+ A	8,13,5 <br/>  
+ B	10,20,7   <br/>
+ C	8,9,7   <br/>
+ D	20,5,20   <br/>
+</blockquote></td><td>
                     <img src="https://lh3.googleusercontent.com/-XcbQV79KtWw/Uab0LHLJCgI/AAAAAAAAAFk/tG07W3EVTOc/w394-h336-no/ev.barcharts.003.png"> </td></tr> 
                     </tbody>
                 </table>
