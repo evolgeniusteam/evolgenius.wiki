@@ -1,4 +1,5 @@
-_**NOTE**_    
+_**NOTE**_
+
 1. please send email to us (evolgenius.team@gmail.com) if you have any questions; attach your datasets and trees if necessary.
 1. please consult the tree 'heatmaps' in the DEMOS project to see the Heatmap in action
 1. when exported to pdf using Firefox, the color gradient in the legend is known to be wrong; therefore Google Chrome is strongly recommended.
