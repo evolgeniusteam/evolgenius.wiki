@@ -1,18 +1,18 @@
 Documentation Index
 
-Home
+[[Home|Home]]
 
-WHAT'S NEW
+[[WHAT'S NEW|What's NEW]]
 
-Supported browsers
+[[Supported browsers|Supported browsers]]
 
-A quick start
-* Add a new tree to a new project
-* Change the branch and leaf colors of the tree
-* Add pie charts to the tree
-* Add bar plots to the tree
-* Add colored objects/shapes to the tree
-* Play around and then export the tree to pdf file
+[[A quick start|A quick start]]
+* [[Add a new tree to a new project|Add a new tree to a new project]]
+* [[Change the branch and leaf colors of the tree|Change the branch and leaf colors of the tree]]
+* [[Add pie charts to the tree|Add pie charts to the tree]]
+* [[Add bar plots to the tree|Add bar plots to the tree (next to the leaf labels)]]
+* [[Add colored objects/shapes to the tree|Add colored objects shapes to the tree (next to the leaf labels)]]
+* [[Play around and then export the tree to pdf file|Play around and then export the tree to pdf file]]
 
 A not so quick start
 * Crete an account
