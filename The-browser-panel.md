@@ -1,6 +1,6 @@
 [[The project panel|The project panel]]
 
-* [[expand / close the member view|The project panel#expand close the member view]]
+* [[expand / close the member view|The project panel#expand  close the member view]]
 * [[change the color of the project|The project panel#change the color of the project]]
 * [[hide the project "DEMOS"|The project panel#hide the project demos]]
 * [[add a new project|The project panel#add a new project]]
