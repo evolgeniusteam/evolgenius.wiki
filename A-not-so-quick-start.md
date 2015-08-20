@@ -1,6 +1,6 @@
 In this part, we'll introduce the functionalities of EvolView in more details.
 
-* Crete an account
+* [[Crete+an+account|Crete an account]]
 * Use anonymous
 * Login with SNS accounts
 * Get started
