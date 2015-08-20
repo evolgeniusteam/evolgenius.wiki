@@ -1,15 +1,15 @@
 In this part, we'll introduce the datasets of EvolView in more details.
 
-* Dataset overview
-* Stoke color and width
-* Pie charts
-* Bar charts
-* Branch color
-* Leaf color
-* Leaf background color
-* Color strip and color shapes
-* Protein domains
-* Leaf label decorations
-* Group labels
-* Dot plots
-* Heatmap
+* [[Dataset overview|Dataset overview]]
+* [[Stoke color and width|Stoke color and width]]
+* [[Pie charts|Pie charts]]
+* [[Bar charts|Bar charts]]
+* [[Branch color|Branch color]]
+* [[Leaf color|Leaf color]]
+* [[Leaf background color|Leaf background color]]
+* [[Color strip and color shapes|Color strip and color shapes]]
+* [[Protein domains|Protein domains]]
+* [[Leaf label decorations|Leaf label decorations]]
+* [[Group labels|Group labels]]
+* [[Dot plots|Dot plots]]
+* [[Heatmap|Heatmap]]
