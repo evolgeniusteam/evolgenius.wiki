@@ -23,3 +23,5 @@ the browser panel lists all the trees you have; the trees are organized into pro
 * project panel
 * tree panel
 * dataset panel
+
+![](https://img.skitch.com/20111121-pfy2r52kpmgyt6d27akdqhft8.png)
