@@ -1,4 +1,4 @@
-the project panel
+[[The project panel|The project panel]]
 
 * expand / close the member view
 * change the color of the project
@@ -6,7 +6,7 @@ the project panel
 * add a new project
 * delete a project
 
-the tree panel (and its sub- panels)
+[[The tree panel (and its sub panels)|The tree panel (and its sub panels)]]
 
 * expand / close the dataset panels
 * activate an existing tree
