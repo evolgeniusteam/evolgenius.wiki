@@ -30,7 +30,7 @@ Documentation Index
 * [[Dataset overview|Dataset overview]]
 * [[Stoke color and width|Stoke color and width]]
 * [[Pie charts|Pie charts]]
-* [[Bars|Bars]]
+* [[Bar charts|Bar charts]]
 * [[Branch color|Branch color]]
 * [[Leaf color|Leaf color]]
 * [[Leaf background color|Leaf background color]]
