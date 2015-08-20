@@ -26,5 +26,26 @@ A not so quick start
 * The toolbar
 * The canvas
 
-Dataset overview
-*
+Dataset in details
+* Dataset overview
+* Stoke color and width
+* Pie charts
+* Bars
+* Branch color
+* Leaf color
+* Leaf background color
+* Color strip and color shapes
+* Protein domains
+* Leaf label decorations
+* Group labels
+* Dot plots
+* Heatmap
+
+Share your trees
+
+Supported tree formats
+
+Contact information
+
+Acknowledgements
+
