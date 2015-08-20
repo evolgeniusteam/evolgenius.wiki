@@ -1,10 +1,10 @@
 [[The project panel|The project panel]]
 
 * [[expand / close the member view|The project panel#expand / close the member view]]
-* change the color of the project
-* hide the project "DEMOS"
-* add a new project
-* delete a project
+* [[change the color of the project|The project panel#change the color of the project]]
+* [[hide the project "DEMOS"|The project panel#hide the project "DEMOS"]]
+* [[add a new project|The project panel#add a new project]]
+* [[delete a project|The project panel#delete a project]]
 
 [[The tree panel (and its sub panels)|The tree panel (and its sub panels)]]
 
