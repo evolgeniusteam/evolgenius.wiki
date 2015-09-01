@@ -3,9 +3,9 @@
 * modifiers and
 * data
 
-`<pre>`
-`!legendText	group 1,group 2,group 3`
-`</pre>`
+<pre>
+!legendText	group 1,group 2,group 3
+</pre>
 
 For example:
 >  \## -- here is an example dataset of a barplot; lines start with # are annotations and will not be parsed by EvolView --   
