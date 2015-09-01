@@ -5,6 +5,7 @@
 
 <pre>
 !legendText	group 1,group 2,group 3
+A	BDE
 </pre>
 
 For example:
