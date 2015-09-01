@@ -1,8 +1,5 @@
 # A quick start
 
-`A\	BDE`
-
-
 In this "quick start", we'll show you step-by-step how to use this tool to display and customize a tree:
 
 * [[Add a new tree (and a new project),|Add a new tree to a new project]]
