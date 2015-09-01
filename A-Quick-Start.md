@@ -1,8 +1,7 @@
 # A quick start
 
-`A	BDE`
+`A\	BDE`
 
-	A\tBDE
 
 In this "quick start", we'll show you step-by-step how to use this tool to display and customize a tree:
 
