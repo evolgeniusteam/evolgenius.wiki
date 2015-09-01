@@ -3,10 +3,17 @@
 * modifiers and
 * data
 
+<table>
+    <tr>
+        <td>
 <pre>
 !legendText	group 1,group 2,group 3
 A	BDE
 </pre>
+</td>
+    </tr>
+</table>
+
 
 For example:
 >  \## -- here is an example dataset of a barplot; lines start with # are annotations and will not be parsed by EvolView --   
